@@ -13,6 +13,3 @@ This is a classic console-based Snake game built entirely in Java, using only ba
 2.  Open a terminal or command prompt in the `src` folder.
 3.  Compile the Java file: `javac Game.java`
 4.  Run the compiled code: `java Game`
-
-## Demo
-(Optional: You can add a screenshot or a GIF of your game in action here!)
