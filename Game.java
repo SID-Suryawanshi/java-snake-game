@@ -45,6 +45,7 @@ public class Game {
         Scanner sc = new Scanner(System.in);
 
         char direction = 'R'; // (R : Right, L : Left, U : Up, D : Down)
+        int score = 0;
         while (true) {
 //            Clear console:
             for (int i = 0; i < 50; i++) {
@@ -99,12 +100,14 @@ public class Game {
                 }
             }
             if (isGameOver) {
+                score = 0;
                 break;
             }
 
 //            Food eating mechanism:
             if (snakeX[0] == foodX && snakeY[0] == foodY) {
                 snakeLength++;
+                score++;
                 foodX = random.nextInt(BOARD_WIDTH);
                 foodY = random.nextInt(BOARD_HEIGHT);
             }
@@ -121,6 +124,7 @@ public class Game {
             }
             gameBoard[foodY][foodX] = '*';
             printBoard(gameBoard);
+            System.out.println("Total Score = " + score);
 
 //            Pause or delay:
             try {
