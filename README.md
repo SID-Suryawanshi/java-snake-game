@@ -6,6 +6,7 @@ This is a classic console-based Snake game built entirely in Java, using only ba
 - Classic snake movement controlled by the player (W, A, S, D).
 - The snake grows longer after eating food.
 - Game ends on collision with the wall or with the snake's own body.
+- Game has score feature that shows the exact player score.
 - All game logic is handled in the console.
 
 ## How to Run
